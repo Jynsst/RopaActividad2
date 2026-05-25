@@ -1,8 +1,10 @@
 package fabrica.ropa;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class Prenda {
+
 
     private String modelo;
     private String tela;
@@ -63,7 +65,7 @@ public class Prenda {
         float montoDeRecuperacionPorLote=this.costoDeProduccion*0.15f;
         return montoDeRecuperacionPorLote;
     }
-    public List<Lote> getLotes{
+    public List<Lote> getLotes(){
         return lotes;
     }
 
